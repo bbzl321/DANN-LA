@@ -1,0 +1,34 @@
+# Data files (generated)
+data/**/*.npy
+data/__pycache__/
+
+# Results (large)
+results/
+results_ecg/
+results_gtf/
+results_gtf_mild/
+results_gtf_strong/
+results_gtf_test/
+results_longhorizon/
+results_sobolev/
+
+# Checkpoints
+models/*.pt
+models/__pycache__/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
