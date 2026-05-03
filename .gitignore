@@ -2,8 +2,22 @@
 data/**/*.npy
 data/__pycache__/
 
-# Results (large)
-results/
+# Results (large) — only *.pt and numpy data ignored
+results/chen/baseline_lstm/
+results/chen/baseline_transformer/
+results/chen/dann_la*/
+results/lorenz/baseline_lstm/
+results/lorenz/baseline_transformer/
+results/lorenz/dann_la*/
+results/lorenz96/baseline_lstm/
+results/lorenz96/baseline_transformer/
+results/lorenz96/dann_la*/
+results/mackey_glass/baseline_lstm/
+results/mackey_glass/baseline_transformer/
+results/mackey_glass/dann_la*/
+results/rossler/baseline_lstm/
+results/rossler/baseline_transformer/
+results/rossler/dann_la*/
 results_ecg/
 results_gtf/
 results_gtf_mild/
